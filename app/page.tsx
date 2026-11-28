@@ -1,11 +1,12 @@
 import Header from '@/components/Header';
-import Hero from '@/components/Hero';
 import ServiceSection from '@/components/ServiceSection';
 import ContactForm from '@/components/ContactForm';
 import Footer from '@/components/Footer';
 import type { ServiceItem } from '@/types';
 import GallerySlides from '@/components/GallerySlides';
 import MainSection from '@/components/MainSection';
+import CanvasCursor from '@/components/CanvasCursor';
+// import FluidCursor from '@/components/FluidCanvasCursor';
 
 const services: ServiceItem[] = [
   {
@@ -38,6 +39,8 @@ export default function Home() {
   return (
     <main className="min-h-screen">
       <Header />
+      <CanvasCursor />
+      {/* <FluidCursor /> */}
       {/* <Hero /> */}
       <MainSection />
       
